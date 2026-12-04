@@ -1,7 +1,7 @@
 {
    "name": "user_manager",
    "type": "module",
-   "version": "1.2.35+p11700",
+   "version": "1.2.36+p11800",
    "description": "(AppBuilder) A microservice for managing Users",
    "main": "app.js",
    "author": "Johnny Hausman",
